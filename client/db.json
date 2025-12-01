@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "id": "f26a",
+      "fname": "Menda Naveen",
+      "email": "naveen.menda96@gmail.com",
+      "username": "Naveen096@",
+      "phone": "9121939409",
+      "password": "123456"
+    },
+    {
+      "id": "e0f5",
+      "fname": "Menda Naveen",
+      "email": "naveen.menda96@gmail.com",
+      "username": "Naveen096@",
+      "phone": "9121939409",
+      "password": "Naveen@1234"
+    },
+    {
+      "id": 1764569589402,
+      "title": "JavaScript",
+      "content": "avaScript is a programming language that makes web pages interactive, allowing you to respond to user actions and dynamically change content. You can store data using variables (let, const, var) and work with different data types like strings, numbers, booleans, arrays, objects, null, and undefined. Functions let you run reusable blocks of code, while conditionals (if, else) help make decisions based on certain conditions. Loops (for, while) allow you to repeat actions multiple times. JavaScript interacts with the webpage through events (onclick, addEventListener) and DOM manipulation.",
+      "isPinned": false,
+      "timestamp": 1764569589402
+    }
+  ]
+}

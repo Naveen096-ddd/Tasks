@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.bg-animated {
+  background: linear-gradient(120deg, #6a11cb, #2575fc, #ff00cc, #00dbde);
+  background-size: 400% 400%;
+  animation: bgMove 15s ease infinite;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+@keyframes cardFloat {
+  0% { opacity: 0; transform: translateY(30px) scale(0.95); }
+  60% { opacity: 1; transform: translateY(-5px) scale(1.02); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.animate-card {
+  animation: cardFloat 1s ease-out;
+}
+
+/* Add this CSS to your project's main stylesheet (e.g., index.css) */
+@keyframes color-cycle {
+  0% { background-color: #63b3ed; } /* blue-400 equivalent */
+  33% { background-color: #f6ad55; } /* orange-400 equivalent */
+  66% { background-color: #9f7aea; } /* purple-400 equivalent */
+  100% { background-color: #63b3ed; }
+}
+
+.animate-bg-color-cycle {
+ background: linear-gradient(120deg, #6a11cb, #2575fc, #ff00cc, #00dbde);
+  background-size: 400% 400%;
+  animation: bgMove 15s ease infinite;
+}
